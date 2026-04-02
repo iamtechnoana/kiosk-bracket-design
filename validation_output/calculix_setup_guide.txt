@@ -1,0 +1,38 @@
+
+CalculiX FEA Entegrasyon Rehberi
+==================================
+Bu dosya, analitik dogrulamadan sonraki adim olan
+CalculiX ile tam 3D FEA entegrasyonu icin kilavuzdur.
+
+GEREKSINIMLER:
+--------------
+1. CalculiX kurulumu:
+   - Windows: https://calculix.de/ -> CalculiX GraphiX (CGX) + Solver (CCX)
+   - Veya: winget install CalculiX
+
+2. Python paketleri:
+   py -m pip install gmsh meshio
+
+CALISMA AKISI (kurulum sonrasi):
+---------------------------------
+1. STEP dosyasindan mesh uret:
+   py 06b_ccx_mesh.py --step cad_output/kiosk_bracket.step
+
+2. CalculiX input dosyasi olustur ve calistir:
+   py 06c_ccx_run.py --inp kiosk_bracket.inp --force 220
+
+3. Sonuclari parse et ve surrogate ile karsilastir:
+   py 06c_ccx_run.py --compare
+
+SINIR KOSULLARI (L-braket icin):
+----------------------------------
+- Flans yuzey: ENCASTRE (tam ankastre)
+- Kol ucu: Distributed load = F/A [N/mm^2], -Z yonunde
+- Malzeme: MAT_ELAST (E, nu=0.3)
+- Analiz: *STATIC, LINEAR
+
+BEKLENEN SONUC:
+---------------
+- Von Mises: FEA > Analitik (~%10-20 fark, stres konsantrasyonu)
+- Defleksiyon: FEA ~ Analitik (kiriş teorisi iyi uyar)
+- Kritik bolge: Kol-flans baglantisi (corner stress)

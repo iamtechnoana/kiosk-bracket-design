@@ -1,0 +1,41 @@
+{
+  "screen_masses": [
+    8,
+    15,
+    25
+  ],
+  "dynamic_factors": [
+    1.3,
+    1.5,
+    1.8
+  ],
+  "goals": [
+    "lightweight",
+    "safe",
+    "cheap"
+  ],
+  "profiles": [
+    "flat",
+    "u_prof",
+    "rhs",
+    "l_prof"
+  ],
+  "vesa_map": {
+    "8": "75x75",
+    "15": "100x100",
+    "25": "200x200"
+  },
+  "profile_h_map": {
+    "flat": 0,
+    "u_prof": 60,
+    "rhs": 60,
+    "l_prof": 70
+  },
+  "thick_map": {
+    "flat": 6,
+    "u_prof": 4,
+    "rhs": 4,
+    "l_prof": 5
+  },
+  "force_material": null
+}

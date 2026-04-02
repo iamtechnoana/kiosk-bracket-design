@@ -1,0 +1,34 @@
+
+=======================================================
+  Kiosk Braket Generative Design Optimizasyonu
+=======================================================
+  Ekran arl : 15.0 kg
+  Dinamik katsay: 1.5
+  Hedef          : safe
+=======================================================
+
+  OPTMAL TASARIM (SAFE)
+----------------------------------------
+  Malzeme        : S355_steel
+  Kol uzunluu   : 87.8 mm
+  Kol genilii  : 119.4 mm
+  Et kalnl   : 11.96 mm
+  Flan yksekl. : 191.0 mm
+  Takviye nervr: Evet (7.9 mm)
+----------------------------------------
+  Von Mises geril: 4.0 MPa
+  Defleksiyon    : 0.095 mm
+  Gvenlik kat.  : 79.28
+  Ktle          : 3645.2 g
+  Maliyet endeksi: 5.103
+  Geerlilik     : %100.0
+=======================================================
+
+  TM MALZEME KARILATIRMASI
+-------------------------------------------------------
+  Malzeme           Stress     Defl     SF    Ktle  Maliyet
+  ---------------    (MPa)     (mm)             (g)      idx
+  Al6061               4.3   -0.075  78.16   1223.2    3.425
+  S235_steel           4.3    0.091  71.23   3584.5    3.584
+  S355_steel           4.0    0.095  79.28   3645.2    5.103
+=======================================================

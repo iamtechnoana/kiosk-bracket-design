@@ -1,0 +1,25 @@
+# Generated CAD files (large binaries)
+*.step
+*.stl
+*.msh
+*.inp
+
+# Trained models (reproducible via 02_train_model.py)
+models/*.pkl
+
+# Python
+__pycache__/
+*.pyc
+
+# Caches
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

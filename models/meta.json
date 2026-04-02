@@ -1,0 +1,18 @@
+{
+  "features": [
+    "material_enc",
+    "arm_length_mm",
+    "arm_width_mm",
+    "thickness_mm",
+    "flange_h_mm",
+    "has_gusset",
+    "gusset_thick_mm",
+    "screen_mass_kg",
+    "dynamic_factor"
+  ],
+  "materials": [
+    "Al6061",
+    "S235_steel",
+    "S355_steel"
+  ]
+}

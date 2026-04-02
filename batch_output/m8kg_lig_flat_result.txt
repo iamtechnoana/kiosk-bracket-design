@@ -1,0 +1,34 @@
+
+=======================================================
+  Kiosk Braket Generative Design Optimizasyonu
+=======================================================
+  Ekran arl : 8.0 kg
+  Dinamik katsay: 1.3
+  Hedef          : lightweight
+=======================================================
+
+  OPTMAL TASARIM (LIGHTWEIGHT)
+----------------------------------------
+  Malzeme        : Al6061
+  Kol uzunluu   : 80.0 mm
+  Kol genilii  : 41.6 mm
+  Et kalnl   : 3.64 mm
+  Flan yksekl. : 60.0 mm
+  Takviye nervr: Hayr
+----------------------------------------
+  Von Mises geril: 105.0 MPa
+  Defleksiyon    : 14.141 mm
+  Gvenlik kat.  : 5.45
+  Ktle          : 57.2 g
+  Maliyet endeksi: 0.160
+  Geerlilik     : %80.4
+=======================================================
+
+  TM MALZEME KARILATIRMASI
+-------------------------------------------------------
+  Malzeme           Stress     Defl     SF    Ktle  Maliyet
+  ---------------    (MPa)     (mm)             (g)      idx
+  Al6061             105.0   14.141   5.45     57.2    0.160
+  S355_steel         118.3    2.213   5.29    155.1    0.217
+  S235_steel         101.6    2.687   1.95    162.7    0.163
+=======================================================
